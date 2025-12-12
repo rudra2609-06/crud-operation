@@ -117,13 +117,16 @@ function App() {
                     User Password
                   </label>
                   <input
-                    type="text"
+                    type="password"
                     className="form-control form-control-lg"
                     name="password"
                     value={userData.password || ""}
                     id="password"
                     placeholder="Enter password"
                     onChange={handleUserInput}
+                    autoComplete="new-password"
+                    minLength="8"
+                    required
                   />
                 </div>
 
